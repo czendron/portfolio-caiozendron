@@ -1,6 +1,6 @@
 # Venture Capital Landscape – Australia vs. Brazil  
 
-This project explores public datasets on venture-capital activity, comparing trends between Australia and Brazil.  
+This project explores public datasets on venture-capital activity in Australia.  
 It focuses on funding rounds, deal volume, invested capital, and startup growth metrics.  
 
 ### Objectives
